@@ -48,45 +48,4 @@
 </footer>
 
 </body>
-</html>
-
-
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f2f2f2;
-}
-
-header {
-  background: #1f2933;
-  color: white;
-  padding: 25px;
-  text-align: center;
-}
-
-nav {
-  background: #111827;
-  text-align: center;
-  padding: 10px;
-}
-
-nav a {
-  color: white;
-  margin: 0 15px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-section {
-  background: white;
-  margin: 20px;
-  padding: 20px;
-  border-radius: 8px;
-}
-
-footer {
-  background: #1f2933;
-  color: white;
-  text-align: center;
-  padding: 10px;
-}
+</hyml>
